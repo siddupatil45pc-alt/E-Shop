@@ -1,0 +1,11 @@
+{
+  "name": "Remix: E-Shopy",
+  "description": "Multi-role full-stack e-commerce marketplace featuring a floating Gemini AI Shopping Assistant, dedicated Seller Inventory panel, Admin Operations Control Room, and interactive Delivery Boy tracker.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
